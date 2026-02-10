@@ -49,5 +49,5 @@ SolidLoop Studio는 단단한 구조와 반복적인 개선을 기반으로, 안
 문의 또는 협업 제안은 아래로 연락해주세요.
 
 **SolidLoop Studio**  
-Email: **[gg82win@gmail.com]**
+Email: **[admin@solidloop-studio.xyz]**
 
